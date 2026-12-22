@@ -201,12 +201,3 @@ Mayhem Expanded - это неофициальный фанатский прое�
 # Тема русской версии мода
 * [Русская версия мода](https://apocalypse.moy.su/forum/341-2172-1)
 
-# **Поддержка - перевод**
-
-* Boosty - https://boosty.to/alexalsp/donate
-* Webmoney - https://funding.webmoney.ru/stati-novosti-programmy-mody
-* WMZ: Z143317192317
-* Payeer: P48650932
-* Рaypal - https://www.paypal.com/donate/?hosted_button_id=QF2HWK7JH67B4
-* ko-fi - https://ko-fi.com/alexalsp
-* wayforpay - https://secure.wayforpay.com/tips/t363e9766a2d1
