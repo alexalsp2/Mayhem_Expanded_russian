@@ -167,6 +167,7 @@ Mayhem Expanded - это дополнение для Renegades, созданно
 - **Joubarbe** - за оригинальную серию Mayhem, Mayhem 3 и первый генератор галактик для Mayhem.
 - **Hector0x** - за Mayhem 3 Zero Hour.
 - **Mordan (Hairless-Ape)** - за Mayhem 3 Renegades, ZMap и перенесённые из Mayhem FoF наработки с указанием авторства.
+- **Herobetty** - автор  дополнения **Mayhem Expanded**
 
 ### Локализация и ресурсы
 
