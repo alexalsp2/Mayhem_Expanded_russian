@@ -4,7 +4,8 @@ Mayhem Expanded - это дополнение для Renegades, созданно
 
 ## Загрузка и поддержка
 
-- [Скачать Mayhem Expanded на ModDB](https://www.moddb.com/mods/mayhem-expanded)
+- [Скачать Mayhem Expanded на ModDB - Английская версия](https://www.moddb.com/mods/mayhem-expanded)
+- [Скачать Mayhem Expanded на github - Английская версия]([https://forum.egosoft.com/viewtopic.php?t=473331](https://github.com/ECEStuff/Mayhem-Expanded)
 - [Исходный код и отдельные релизы Azimuth](https://github.com/ECEStuff/Azimuth_Mayhem_MapGen)
 - [Официальный сервер Mayhem Expanded и Azimuth в Discord](https://discord.gg/7Z34mZWyMM)
 - [Обсуждение и поддержка на форумах Egosoft](https://forum.egosoft.com/viewtopic.php?t=473331)
